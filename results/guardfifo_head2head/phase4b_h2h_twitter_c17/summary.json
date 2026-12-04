@@ -1,0 +1,21 @@
+{
+  "run_name": "phase4b_h2h_twitter_c17",
+  "finished_utc": "2026-12-03T04:19:52Z",
+  "aborted_on_error": false,
+  "total_recorded": 12,
+  "ok_count": 12,
+  "failed_count": 0,
+  "dmesg_audit": {
+    "dmesg_log_path": "/home/ubuntu/cache_ext/lab_workspace/logs/phase4b_h2h_twitter_c17_dmesg.log",
+    "dmesg_tail_lines": 50,
+    "flagged_count": 6,
+    "flagged_samples": [
+      "[19588.726139] Call Trace:",
+      "[19588.726305] Memory cgroup out of memory: Killed process 35400 (run_leveldb) total-vm:2015716kB, anon-rss:1030208kB, file-rss:3968kB, shmem-rss:0kB, UID:0 pgtables:2888kB oom_score_adj:0",
+      "[19922.996757] Call Trace:",
+      "[19922.997093] Memory cgroup out of memory: Killed process 35838 (run_leveldb) total-vm:1800216kB, anon-rss:1030488kB, file-rss:4096kB, shmem-rss:0kB, UID:0 pgtables:2500kB oom_score_adj:0",
+      "[20263.829053] Call Trace:",
+      "[20263.829218] Memory cgroup out of memory: Killed process 36274 (run_leveldb) total-vm:1911344kB, anon-rss:1030156kB, file-rss:4096kB, shmem-rss:0kB, UID:0 pgtables:2900kB oom_score_adj:0"
+    ]
+  }
+}

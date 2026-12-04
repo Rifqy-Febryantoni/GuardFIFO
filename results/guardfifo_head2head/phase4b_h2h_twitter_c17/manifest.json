@@ -1,0 +1,131 @@
+{
+  "run_name": "phase4b_h2h_twitter_c17",
+  "suite": "twitter",
+  "seed": 20264402,
+  "iterations": 2,
+  "cpu_mask": "0,2",
+  "no_smt_toggle": true,
+  "ycsb_branch": null,
+  "fail_fast": true,
+  "wrapper_sha256": "ec4fe84b71422e0558e64e790a481651483654706a0eabdd3280f80e36946b39",
+  "system_pre_run": {
+    "utc": "2026-12-03T03:54:37Z",
+    "uname_r": "6.6.8-cache-ext+",
+    "nproc": 4,
+    "uptime": "03:54:35 up 1 day,  1:27,  2 users,  load average: 1.75, 1.71, 1.08",
+    "free_h": "total        used        free      shared  buff/cache   available\nMem:            31Gi       1.2Gi        28Gi       4.0Mi       1.6Gi        30Gi\nSwap:             0B          0B          0B",
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root        61G  7.0G   54G  12% /\n/dev/sdb1       147G   59G   81G  43% /mnt",
+    "git_commit": "6c3b8a0df790c3182a4f6cab33f3e4db23d6f813"
+  },
+  "total_units": 12,
+  "execution_plan": [
+    {
+      "order": 1,
+      "unit_id": "twitter_cluster17__baseline_lru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 2,
+      "unit_id": "twitter_cluster17__cache_ext_lhd__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 3,
+      "unit_id": "twitter_cluster17__baseline_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 4,
+      "unit_id": "twitter_cluster17__cache_ext_as3fifo_v3__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_as3fifo_v3",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 5,
+      "unit_id": "twitter_cluster17__baseline_mglru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 6,
+      "unit_id": "twitter_cluster17__cache_ext_s3fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 7,
+      "unit_id": "twitter_cluster17__cache_ext_sampling__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 8,
+      "unit_id": "twitter_cluster17__cache_ext_as3fifo_v3__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_as3fifo_v3",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 9,
+      "unit_id": "twitter_cluster17__baseline_lru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_lru",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 10,
+      "unit_id": "twitter_cluster17__cache_ext_sampling__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 11,
+      "unit_id": "twitter_cluster17__cache_ext_lhd__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 12,
+      "unit_id": "twitter_cluster17__cache_ext_s3fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "run_name": "phase1_filesearch",
+  "finished_utc": "2026-12-01T16:00:07Z",
+  "total_recorded": 18,
+  "ok_count": 0,
+  "failed_count": 18,
+  "dmesg_audit": {
+    "dmesg_log_path": "/home/ubuntu/cache_ext/lab_workspace/logs/phase1_filesearch_dmesg.log",
+    "dmesg_tail_lines": 50,
+    "flagged_count": 0,
+    "flagged_samples": []
+  }
+}

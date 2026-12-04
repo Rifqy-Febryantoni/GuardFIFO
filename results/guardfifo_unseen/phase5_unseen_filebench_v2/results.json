@@ -1,0 +1,89 @@
+[
+  {
+    "unit_id": "ext_filebench_webserver__baseline_mglru__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "baseline_mglru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:49:34.792135+00:00",
+    "status": "OK",
+    "results": {
+      "ops_per_sec": 39058.544,
+      "mb_per_sec": 210.0
+    },
+    "utc_end": "2026-12-04T01:50:21.346300+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__cache_ext_as3fifo_v3__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:50:21.346778+00:00",
+    "status": "OK",
+    "results": {
+      "ops_per_sec": 42773.259,
+      "mb_per_sec": 230.1
+    },
+    "teardown": {
+      "loader": "cache_ext_as3fifo_v3.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 536870912 bytes\nCache size: 131072 pages\nas3fifo_v3_stats: windows=35 guard_act=0 guard_deact=0 final_guard=0 small_pct=5 (min=5,max=7)\n"
+    },
+    "v3_telemetry": {},
+    "utc_end": "2026-12-04T01:51:20.798805+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__cache_ext_s3fifo__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "cache_ext_s3fifo",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:51:20.799563+00:00",
+    "status": "OK",
+    "results": {
+      "ops_per_sec": 40794.797,
+      "mb_per_sec": 219.3
+    },
+    "teardown": {
+      "loader": "cache_ext_s3fifo.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 536870912 bytes\nCache size: 131072 pages\n"
+    },
+    "utc_end": "2026-12-04T01:52:20.021870+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__cache_ext_sampling__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "cache_ext_sampling",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:52:20.023363+00:00",
+    "status": "OK",
+    "results": {
+      "ops_per_sec": 40811.18,
+      "mb_per_sec": 219.5
+    },
+    "teardown": {
+      "loader": "cache_ext_sampling.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "utc_end": "2026-12-04T01:53:20.512792+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__baseline_lru__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "baseline_lru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:53:20.514244+00:00",
+    "status": "OK",
+    "results": {
+      "ops_per_sec": 39318.661,
+      "mb_per_sec": 211.4
+    },
+    "utc_end": "2026-12-04T01:54:10.046569+00:00"
+  }
+]

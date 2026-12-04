@@ -1,0 +1,270 @@
+[
+  {
+    "unit_id": "filesearch__cache_ext_sampling__iter2",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_sampling",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_sampling.out",
+    "fadvise": "",
+    "iteration": 2,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:40:19Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 75.77569048000441
+    },
+    "teardown": {
+      "loader": "cache_ext_sampling.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "finished_utc": "2026-12-03T03:41:48Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_sampling__iter1",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_sampling",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_sampling.out",
+    "fadvise": "",
+    "iteration": 1,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:41:51Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 76.62486300300225
+    },
+    "teardown": {
+      "loader": "cache_ext_sampling.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "finished_utc": "2026-12-03T03:43:22Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_mru__iter2",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_mru",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_mru.out",
+    "fadvise": "",
+    "iteration": 2,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:43:25Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 39.37412559399672
+    },
+    "teardown": {
+      "loader": "cache_ext_mru.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "finished_utc": "2026-12-03T03:44:18Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_mru__iter1",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_mru",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_mru.out",
+    "fadvise": "",
+    "iteration": 1,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:44:21Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 39.82442188099958
+    },
+    "teardown": {
+      "loader": "cache_ext_mru.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "finished_utc": "2026-12-03T03:45:15Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_s3fifo__iter2",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_s3fifo",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_s3fifo.out",
+    "fadvise": "",
+    "iteration": 2,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:45:18Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 97.8348976339912
+    },
+    "teardown": {
+      "loader": "cache_ext_s3fifo.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 1073741824 bytes\nCache size: 262144 pages\n"
+    },
+    "finished_utc": "2026-12-03T03:47:10Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_as3fifo_v3__iter1",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_as3fifo_v3.out",
+    "fadvise": "",
+    "iteration": 1,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:47:13Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 52.76810301699152
+    },
+    "teardown": {
+      "loader": "cache_ext_as3fifo_v3.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 1073741824 bytes\nCache size: 262144 pages\nas3fifo_v3_stats: windows=12 guard_act=1 guard_deact=0 final_guard=1 small_pct=7 (min=6,max=7)\n"
+    },
+    "finished_utc": "2026-12-03T03:48:20Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_s3fifo__iter1",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_s3fifo",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_s3fifo.out",
+    "fadvise": "",
+    "iteration": 1,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:48:23Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 96.99213545500243
+    },
+    "teardown": {
+      "loader": "cache_ext_s3fifo.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 1073741824 bytes\nCache size: 262144 pages\n"
+    },
+    "finished_utc": "2026-12-03T03:50:13Z"
+  },
+  {
+    "unit_id": "filesearch__baseline_lru__iter1",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "baseline_lru",
+    "policy_kind": "baseline",
+    "mglru_enabled": false,
+    "loader": null,
+    "fadvise": "",
+    "iteration": 1,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:50:16Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 90.8765575169964
+    },
+    "teardown": {},
+    "finished_utc": "2026-12-03T03:51:48Z"
+  },
+  {
+    "unit_id": "filesearch__baseline_lru__iter2",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "baseline_lru",
+    "policy_kind": "baseline",
+    "mglru_enabled": false,
+    "loader": null,
+    "fadvise": "",
+    "iteration": 2,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:51:51Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 91.82593103400723
+    },
+    "teardown": {},
+    "finished_utc": "2026-12-03T03:53:23Z"
+  },
+  {
+    "unit_id": "filesearch__cache_ext_as3fifo_v3__iter2",
+    "suite": "filesearch",
+    "comparison_class": "generic",
+    "benchmark": "filesearch",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "policy_kind": "cache_ext",
+    "mglru_enabled": false,
+    "loader": "cache_ext_as3fifo_v3.out",
+    "fadvise": "",
+    "iteration": 2,
+    "cgroup_size_bytes": 1073741824,
+    "cpu_mask": "0,2",
+    "smt_toggle": false,
+    "started_utc": "2026-12-03T03:53:26Z",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 52.25786922000407
+    },
+    "teardown": {
+      "loader": "cache_ext_as3fifo_v3.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 1073741824 bytes\nCache size: 262144 pages\nas3fifo_v3_stats: windows=12 guard_act=1 guard_deact=0 final_guard=1 small_pct=7 (min=6,max=7)\n"
+    },
+    "finished_utc": "2026-12-03T03:54:32Z"
+  }
+]

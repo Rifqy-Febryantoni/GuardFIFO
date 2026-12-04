@@ -1,0 +1,237 @@
+{
+  "run_name": "phase1_v2_twitter_c17",
+  "suite": "twitter",
+  "seed": 20261217,
+  "iterations": 3,
+  "cpu_mask": "0,2",
+  "no_smt_toggle": true,
+  "wrapper_sha256": "a051f63dc9da6eb6206e9727b8d0e7db6bd182e23de86891a42a5285f97bf844",
+  "system_pre_run": {
+    "utc": "2026-12-01T19:00:53Z",
+    "uname_r": "6.6.8-cache-ext+",
+    "nproc": 4,
+    "uptime": "19:00:51 up  3:40,  2 users,  load average: 1.51, 3.44, 3.81",
+    "free_h": "total        used        free      shared  buff/cache   available\nMem:            31Gi       1.0Gi        29Gi       4.0Mi       1.5Gi        30Gi\nSwap:             0B          0B          0B",
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root        61G  6.9G   55G  12% /\n/dev/sdb1       147G   59G   81G  42% /mnt",
+    "git_commit": "6c3b8a0df790c3182a4f6cab33f3e4db23d6f813"
+  },
+  "total_units": 24,
+  "execution_plan": [
+    {
+      "order": 1,
+      "unit_id": "twitter_cluster17__cache_ext_mglru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 2,
+      "unit_id": "twitter_cluster17__cache_ext_fifo__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 3,
+      "unit_id": "twitter_cluster17__cache_ext_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 4,
+      "unit_id": "twitter_cluster17__baseline_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 5,
+      "unit_id": "twitter_cluster17__cache_ext_s3fifo__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 6,
+      "unit_id": "twitter_cluster17__cache_ext_mru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_mru",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 7,
+      "unit_id": "twitter_cluster17__cache_ext_mglru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 8,
+      "unit_id": "twitter_cluster17__baseline_mglru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 9,
+      "unit_id": "twitter_cluster17__cache_ext_fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 10,
+      "unit_id": "twitter_cluster17__cache_ext_fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 11,
+      "unit_id": "twitter_cluster17__cache_ext_sampling__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 12,
+      "unit_id": "twitter_cluster17__cache_ext_s3fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 13,
+      "unit_id": "twitter_cluster17__baseline_lru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 14,
+      "unit_id": "twitter_cluster17__cache_ext_s3fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 15,
+      "unit_id": "twitter_cluster17__cache_ext_sampling__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 16,
+      "unit_id": "twitter_cluster17__cache_ext_lhd__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 17,
+      "unit_id": "twitter_cluster17__baseline_mglru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_mglru",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 18,
+      "unit_id": "twitter_cluster17__cache_ext_lhd__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 19,
+      "unit_id": "twitter_cluster17__cache_ext_mru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_mru",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 20,
+      "unit_id": "twitter_cluster17__baseline_lru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_lru",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 21,
+      "unit_id": "twitter_cluster17__cache_ext_sampling__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 22,
+      "unit_id": "twitter_cluster17__cache_ext_mru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_mru",
+      "iteration": 2,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 23,
+      "unit_id": "twitter_cluster17__cache_ext_lhd__iter1",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 1,
+      "cgroup_size_bytes": 117358449
+    },
+    {
+      "order": 24,
+      "unit_id": "twitter_cluster17__baseline_lru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "twitter_cluster17",
+      "policy_id": "baseline_lru",
+      "iteration": 3,
+      "cgroup_size_bytes": 117358449
+    }
+  ]
+}

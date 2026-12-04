@@ -1,0 +1,182 @@
+{
+  "run_name": "phase1_filesearch",
+  "suite": "filesearch",
+  "seed": 20261201,
+  "iterations": 3,
+  "cpu_mask": "0-3",
+  "wrapper_sha256": "dedc077d4aa8093d3c6fd07918e109582347acd9d5aa6f12aaa187dd13a3e398",
+  "system_pre_run": {
+    "utc": "2026-12-01T15:59:11Z",
+    "uname_r": "6.6.8-cache-ext+",
+    "nproc": 4,
+    "uptime": "15:59:10 up 38 min,  1 user,  load average: 0.98, 1.32, 0.97",
+    "free_h": "total        used        free      shared  buff/cache   available\nMem:            31Gi       1.1Gi       1.9Gi       4.0Mi        28Gi        30Gi\nSwap:             0B          0B          0B",
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root        61G  6.9G   55G  12% /\n/dev/sdb1       147G   49G   91G  35% /mnt",
+    "git_commit": "6c3b8a0df790c3182a4f6cab33f3e4db23d6f813"
+  },
+  "total_units": 18,
+  "execution_plan": [
+    {
+      "order": 1,
+      "unit_id": "filesearch__cache_ext_fifo__iter3",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 2,
+      "unit_id": "filesearch__cache_ext_s3fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 3,
+      "unit_id": "filesearch__cache_ext_s3fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 4,
+      "unit_id": "filesearch__cache_ext_fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 5,
+      "unit_id": "filesearch__cache_ext_mru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_mru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 6,
+      "unit_id": "filesearch__cache_ext_mru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_mru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 7,
+      "unit_id": "filesearch__baseline_lru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 8,
+      "unit_id": "filesearch__baseline_mglru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "baseline_mglru",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 9,
+      "unit_id": "filesearch__cache_ext_sampling__iter1",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 10,
+      "unit_id": "filesearch__cache_ext_sampling__iter2",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 11,
+      "unit_id": "filesearch__cache_ext_mru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_mru",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 12,
+      "unit_id": "filesearch__baseline_lru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "baseline_lru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 13,
+      "unit_id": "filesearch__baseline_lru__iter3",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "baseline_lru",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 14,
+      "unit_id": "filesearch__cache_ext_sampling__iter3",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 15,
+      "unit_id": "filesearch__baseline_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 16,
+      "unit_id": "filesearch__cache_ext_s3fifo__iter3",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 17,
+      "unit_id": "filesearch__cache_ext_fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 18,
+      "unit_id": "filesearch__baseline_mglru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "filesearch",
+      "policy_id": "baseline_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    }
+  ]
+}

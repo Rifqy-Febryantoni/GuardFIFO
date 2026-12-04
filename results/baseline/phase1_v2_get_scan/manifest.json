@@ -1,0 +1,183 @@
+{
+  "run_name": "phase1_v2_get_scan",
+  "suite": "get_scan",
+  "seed": 20261203,
+  "iterations": 3,
+  "cpu_mask": "0,2",
+  "no_smt_toggle": true,
+  "wrapper_sha256": "a051f63dc9da6eb6206e9727b8d0e7db6bd182e23de86891a42a5285f97bf844",
+  "system_pre_run": {
+    "utc": "2026-12-01T17:02:52Z",
+    "uname_r": "6.6.8-cache-ext+",
+    "nproc": 4,
+    "uptime": "17:02:51 up  1:42,  1 user,  load average: 2.93, 5.75, 5.15",
+    "free_h": "total        used        free      shared  buff/cache   available\nMem:            31Gi       1.2Gi        25Gi       4.0Mi       5.5Gi        30Gi\nSwap:             0B          0B          0B",
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root        61G  6.9G   55G  12% /\n/dev/sdb1       147G   49G   91G  35% /mnt",
+    "git_commit": "6c3b8a0df790c3182a4f6cab33f3e4db23d6f813"
+  },
+  "total_units": 18,
+  "execution_plan": [
+    {
+      "order": 1,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_NOREUSE__iter2",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_NOREUSE",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 2,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru__iter1",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 3,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_DONTNEED__iter2",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_DONTNEED",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 4,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_NOREUSE__iter1",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_NOREUSE",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 5,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_SEQUENTIAL__iter1",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_SEQUENTIAL",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 6,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_mglru__iter1",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 7,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_DONTNEED__iter1",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_DONTNEED",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 8,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_DONTNEED__iter3",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_DONTNEED",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 9,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru__iter3",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 10,
+      "unit_id": "mixed_get_scan_scaled50m__cache_ext_get_scan__iter1",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "cache_ext_get_scan",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 11,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_NOREUSE__iter3",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_NOREUSE",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 12,
+      "unit_id": "mixed_get_scan_scaled50m__cache_ext_get_scan__iter2",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "cache_ext_get_scan",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 13,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_mglru__iter2",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 14,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_mglru__iter3",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_mglru",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 15,
+      "unit_id": "mixed_get_scan_scaled50m__cache_ext_get_scan__iter3",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "cache_ext_get_scan",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 16,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_SEQUENTIAL__iter3",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_SEQUENTIAL",
+      "iteration": 3,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 17,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru__iter2",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 18,
+      "unit_id": "mixed_get_scan_scaled50m__baseline_lru_fadvise_SEQUENTIAL__iter2",
+      "comparison_class": "app_informed",
+      "benchmark": "mixed_get_scan_scaled50m",
+      "policy_id": "baseline_lru_fadvise_SEQUENTIAL",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    }
+  ]
+}

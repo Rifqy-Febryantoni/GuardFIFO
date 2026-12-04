@@ -1,0 +1,18 @@
+{
+  "run_name": "phase1_v2_twitter_c18",
+  "finished_utc": "2026-12-02T02:25:00Z",
+  "status": "PARTIAL_STOPPED_KERNEL_HANG_70MIB",
+  "total_recorded": 21,
+  "ok_count": 21,
+  "failed_count": 0,
+  "uncompleted_due_to_kernel_hang": [
+    "twitter_cluster18__cache_ext_lhd__iter1",
+    "twitter_cluster18__baseline_lru__iter1",
+    "twitter_cluster18__cache_ext_sampling__iter1"
+  ],
+  "dmesg_audit": {
+    "dmesg_log_path": "/home/ubuntu/cache_ext/lab_workspace/logs/incident_boot_minus1_twitter_c18_lhd.log",
+    "flagged_count": 2,
+    "note": "Two upstream 6.6.8-cache-ext+ kernel hard-hangs at cgroup=70MiB (linux/mm/cache_ext_ds.c:450); see incident_boot_minus3 and incident_boot_minus1 logs"
+  }
+}

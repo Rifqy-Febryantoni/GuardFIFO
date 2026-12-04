@@ -1,0 +1,183 @@
+{
+  "run_name": "phase1_v2_cpu_overhead",
+  "suite": "cpu_overhead",
+  "seed": 20261202,
+  "iterations": 1,
+  "cpu_mask": "0,2",
+  "no_smt_toggle": true,
+  "wrapper_sha256": "a051f63dc9da6eb6206e9727b8d0e7db6bd182e23de86891a42a5285f97bf844",
+  "system_pre_run": {
+    "utc": "2026-12-01T16:39:47Z",
+    "uname_r": "6.6.8-cache-ext+",
+    "nproc": 4,
+    "uptime": "16:39:45 up  1:19,  1 user,  load average: 0.84, 1.48, 1.43",
+    "free_h": "total        used        free      shared  buff/cache   available\nMem:            31Gi       1.2Gi        29Gi       4.0Mi       1.6Gi        30Gi\nSwap:             0B          0B          0B",
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root        61G  6.9G   55G  12% /\n/dev/sdb1       147G   49G   91G  35% /mnt",
+    "git_commit": "6c3b8a0df790c3182a4f6cab33f3e4db23d6f813"
+  },
+  "total_units": 18,
+  "execution_plan": [
+    {
+      "order": 1,
+      "unit_id": "fio_randread_5GiB__baseline_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 2,
+      "unit_id": "fio_randread_10GiB__cache_ext_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 3,
+      "unit_id": "fio_randread_5GiB__cache_ext_s3fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 4,
+      "unit_id": "fio_randread_10GiB__cache_ext_mru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_mru",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 5,
+      "unit_id": "fio_randread_10GiB__baseline_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 6,
+      "unit_id": "fio_randread_5GiB__cache_ext_lhd__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 7,
+      "unit_id": "fio_randread_10GiB__cache_ext_lhd__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 8,
+      "unit_id": "fio_randread_5GiB__cache_ext_mru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_mru",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 9,
+      "unit_id": "fio_randread_10GiB__cache_ext_s3fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 10,
+      "unit_id": "fio_randread_10GiB__cache_ext_sampling__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 11,
+      "unit_id": "fio_randread_10GiB__cache_ext_fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 12,
+      "unit_id": "fio_randread_5GiB__cache_ext_fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 13,
+      "unit_id": "fio_randread_5GiB__cache_ext_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 14,
+      "unit_id": "fio_randread_5GiB__cache_ext_nop__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_nop",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 15,
+      "unit_id": "fio_randread_10GiB__cache_ext_nop__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "cache_ext_nop",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 16,
+      "unit_id": "fio_randread_5GiB__baseline_lru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    },
+    {
+      "order": 17,
+      "unit_id": "fio_randread_10GiB__baseline_lru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_10GiB",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 10737418240
+    },
+    {
+      "order": 18,
+      "unit_id": "fio_randread_5GiB__cache_ext_sampling__iter1",
+      "comparison_class": "generic",
+      "benchmark": "fio_randread_5GiB",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 1,
+      "cgroup_size_bytes": 5368709120
+    }
+  ]
+}

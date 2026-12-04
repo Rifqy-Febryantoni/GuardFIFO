@@ -1,0 +1,321 @@
+[
+  {
+    "unit_id": "ext_pgbench_mixed__cache_ext_s3fifo__iter1",
+    "suite": "ext_pgbench_mixed",
+    "policy_id": "cache_ext_s3fifo",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:34:58.156098+00:00",
+    "status": "OK",
+    "results": {
+      "pgbench_tps": 2405.749158,
+      "latency_avg_ms": 1.663,
+      "bg_scan_passes": 4
+    },
+    "teardown": {
+      "loader": "cache_ext_s3fifo.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 536870912 bytes\nCache size: 131072 pages\n"
+    },
+    "utc_end": "2026-12-04T01:36:38.908557+00:00"
+  },
+  {
+    "unit_id": "ext_pgbench_mixed__cache_ext_as3fifo_v3__iter1",
+    "suite": "ext_pgbench_mixed",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:36:38.909141+00:00",
+    "status": "OK",
+    "results": {
+      "pgbench_tps": 2272.651512,
+      "latency_avg_ms": 1.76,
+      "bg_scan_passes": 4
+    },
+    "teardown": {
+      "loader": "cache_ext_as3fifo_v3.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 536870912 bytes\nCache size: 131072 pages\nas3fifo_v3_stats: windows=40 guard_act=0 guard_deact=0 final_guard=0 small_pct=5 (min=5,max=7)\n"
+    },
+    "v3_telemetry": {},
+    "utc_end": "2026-12-04T01:38:19.212088+00:00"
+  },
+  {
+    "unit_id": "ext_pgbench_mixed__baseline_mglru__iter1",
+    "suite": "ext_pgbench_mixed",
+    "policy_id": "baseline_mglru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:38:19.222284+00:00",
+    "status": "OK",
+    "results": {
+      "pgbench_tps": 2011.565904,
+      "latency_avg_ms": 1.989,
+      "bg_scan_passes": 4
+    },
+    "utc_end": "2026-12-04T01:39:46.426718+00:00"
+  },
+  {
+    "unit_id": "ext_pgbench_mixed__baseline_lru__iter1",
+    "suite": "ext_pgbench_mixed",
+    "policy_id": "baseline_lru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:39:46.428107+00:00",
+    "status": "OK",
+    "results": {
+      "pgbench_tps": 1842.969495,
+      "latency_avg_ms": 2.17,
+      "bg_scan_passes": 4
+    },
+    "utc_end": "2026-12-04T01:41:13.622693+00:00"
+  },
+  {
+    "unit_id": "ext_pgbench_mixed__cache_ext_sampling__iter1",
+    "suite": "ext_pgbench_mixed",
+    "policy_id": "cache_ext_sampling",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:41:13.624168+00:00",
+    "status": "OK",
+    "results": {
+      "pgbench_tps": 2439.588462,
+      "latency_avg_ms": 1.64,
+      "bg_scan_passes": 4
+    },
+    "teardown": {
+      "loader": "cache_ext_sampling.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "utc_end": "2026-12-04T01:42:53.706746+00:00"
+  },
+  {
+    "unit_id": "ext_duckdb_tpch__cache_ext_sampling__iter1",
+    "suite": "ext_duckdb_tpch",
+    "policy_id": "cache_ext_sampling",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:42:53.708449+00:00",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 21.6435,
+      "qps": 0.5544
+    },
+    "teardown": {
+      "loader": "cache_ext_sampling.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "utc_end": "2026-12-04T01:43:29.596488+00:00"
+  },
+  {
+    "unit_id": "ext_duckdb_tpch__cache_ext_s3fifo__iter1",
+    "suite": "ext_duckdb_tpch",
+    "policy_id": "cache_ext_s3fifo",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:43:29.597680+00:00",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 23.2681,
+      "qps": 0.5157
+    },
+    "teardown": {
+      "loader": "cache_ext_s3fifo.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 536870912 bytes\nCache size: 131072 pages\n"
+    },
+    "utc_end": "2026-12-04T01:44:06.995195+00:00"
+  },
+  {
+    "unit_id": "ext_duckdb_tpch__baseline_lru__iter1",
+    "suite": "ext_duckdb_tpch",
+    "policy_id": "baseline_lru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:44:06.996987+00:00",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 20.8352,
+      "qps": 0.5759
+    },
+    "utc_end": "2026-12-04T01:44:28.687682+00:00"
+  },
+  {
+    "unit_id": "ext_duckdb_tpch__cache_ext_as3fifo_v3__iter1",
+    "suite": "ext_duckdb_tpch",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:44:28.688890+00:00",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 21.8742,
+      "qps": 0.5486
+    },
+    "teardown": {
+      "loader": "cache_ext_as3fifo_v3.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 536870912 bytes\nCache size: 131072 pages\nas3fifo_v3_stats: windows=13 guard_act=0 guard_deact=0 final_guard=0 small_pct=10 (min=7,max=10)\n"
+    },
+    "v3_telemetry": {},
+    "utc_end": "2026-12-04T01:45:04.687374+00:00"
+  },
+  {
+    "unit_id": "ext_duckdb_tpch__baseline_mglru__iter1",
+    "suite": "ext_duckdb_tpch",
+    "policy_id": "baseline_mglru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:45:04.688938+00:00",
+    "status": "OK",
+    "results": {
+      "runtime_sec": 20.3727,
+      "qps": 0.589
+    },
+    "utc_end": "2026-12-04T01:45:25.959540+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__baseline_lru__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "baseline_lru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:45:25.961001+00:00",
+    "status": "OK",
+    "results": {
+      "ops_per_sec": 39233.281,
+      "mb_per_sec": 210.9
+    },
+    "utc_end": "2026-12-04T01:46:12.436644+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__cache_ext_sampling__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "cache_ext_sampling",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:46:12.438080+00:00",
+    "status": "FAILED",
+    "error": "[Errno 13] Permission denied: '00000021'",
+    "utc_end": "2026-12-04T01:46:12.438511+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__cache_ext_as3fifo_v3__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:46:12.439379+00:00",
+    "status": "FAILED",
+    "error": "[Errno 13] Permission denied: '00000021'",
+    "utc_end": "2026-12-04T01:46:12.439665+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__baseline_mglru__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "baseline_mglru",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:46:12.440389+00:00",
+    "status": "FAILED",
+    "error": "[Errno 13] Permission denied: '00000021'",
+    "utc_end": "2026-12-04T01:46:12.440655+00:00"
+  },
+  {
+    "unit_id": "ext_filebench_webserver__cache_ext_s3fifo__iter1",
+    "suite": "ext_filebench_webserver",
+    "policy_id": "cache_ext_s3fifo",
+    "cgroup_bytes": 536870912,
+    "utc_start": "2026-12-04T01:46:12.443017+00:00",
+    "status": "FAILED",
+    "error": "[Errno 13] Permission denied: '00000021'",
+    "utc_end": "2026-12-04T01:46:12.443205+00:00"
+  },
+  {
+    "unit_id": "ext_cloudphysics_trace__baseline_mglru__iter1",
+    "suite": "ext_cloudphysics_trace",
+    "policy_id": "baseline_mglru",
+    "cgroup_bytes": 402653184,
+    "utc_start": "2026-12-04T01:46:12.445395+00:00",
+    "status": "OK",
+    "results": {
+      "elapsed_sec": 18.5097,
+      "throughput_ops_s": 81038.57
+    },
+    "utc_end": "2026-12-04T01:46:31.697994+00:00"
+  },
+  {
+    "unit_id": "ext_cloudphysics_trace__cache_ext_as3fifo_v3__iter1",
+    "suite": "ext_cloudphysics_trace",
+    "policy_id": "cache_ext_as3fifo_v3",
+    "cgroup_bytes": 402653184,
+    "utc_start": "2026-12-04T01:46:31.699325+00:00",
+    "status": "OK",
+    "results": {
+      "elapsed_sec": 18.3598,
+      "throughput_ops_s": 81700.35
+    },
+    "teardown": {
+      "loader": "cache_ext_as3fifo_v3.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 402653184 bytes\nCache size: 98304 pages\nas3fifo_v3_stats: windows=19 guard_act=0 guard_deact=0 final_guard=0 small_pct=5 (min=5,max=7)\n"
+    },
+    "v3_telemetry": {},
+    "utc_end": "2026-12-04T01:47:04.172258+00:00"
+  },
+  {
+    "unit_id": "ext_cloudphysics_trace__cache_ext_sampling__iter1",
+    "suite": "ext_cloudphysics_trace",
+    "policy_id": "cache_ext_sampling",
+    "cgroup_bytes": 402653184,
+    "utc_start": "2026-12-04T01:47:04.174112+00:00",
+    "status": "OK",
+    "results": {
+      "elapsed_sec": 18.989,
+      "throughput_ops_s": 78992.92
+    },
+    "teardown": {
+      "loader": "cache_ext_sampling.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": ""
+    },
+    "utc_end": "2026-12-04T01:47:37.173230+00:00"
+  },
+  {
+    "unit_id": "ext_cloudphysics_trace__cache_ext_s3fifo__iter1",
+    "suite": "ext_cloudphysics_trace",
+    "policy_id": "cache_ext_s3fifo",
+    "cgroup_bytes": 402653184,
+    "utc_start": "2026-12-04T01:47:37.175029+00:00",
+    "status": "OK",
+    "results": {
+      "elapsed_sec": 18.3929,
+      "throughput_ops_s": 81553.29
+    },
+    "teardown": {
+      "loader": "cache_ext_s3fifo.out",
+      "clean_exit": true,
+      "returncode": 0,
+      "stdout": "Press any key to exit...\n",
+      "stderr": "Cgroup size: 402653184 bytes\nCache size: 98304 pages\n"
+    },
+    "utc_end": "2026-12-04T01:48:09.724107+00:00"
+  },
+  {
+    "unit_id": "ext_cloudphysics_trace__baseline_lru__iter1",
+    "suite": "ext_cloudphysics_trace",
+    "policy_id": "baseline_lru",
+    "cgroup_bytes": 402653184,
+    "utc_start": "2026-12-04T01:48:09.725818+00:00",
+    "status": "OK",
+    "results": {
+      "elapsed_sec": 18.6932,
+      "throughput_ops_s": 80243.14
+    },
+    "utc_end": "2026-12-04T01:48:28.972678+00:00"
+  }
+]

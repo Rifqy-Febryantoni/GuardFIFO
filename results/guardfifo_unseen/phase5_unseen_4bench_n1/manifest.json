@@ -1,0 +1,31 @@
+{
+  "run_name": "phase5_unseen_4bench_n1",
+  "seed": 20261204,
+  "kernel": "6.6.8-cache-ext+",
+  "frozen_v3_sha256": "57021ffc6c38fe41c6816f270269c34842eebe6174a057fde8779dbf3d385a66",
+  "script_sha256": "c668abadde4e41522f5557534916077394c0fcfb837bb0a9545c76ea4ce1cc2d",
+  "utc_start": "2026-12-04T01:34:58.155669+00:00",
+  "total_units": 20,
+  "execution_order": [
+    "ext_pgbench_mixed__cache_ext_s3fifo__iter1",
+    "ext_pgbench_mixed__cache_ext_as3fifo_v3__iter1",
+    "ext_pgbench_mixed__baseline_mglru__iter1",
+    "ext_pgbench_mixed__baseline_lru__iter1",
+    "ext_pgbench_mixed__cache_ext_sampling__iter1",
+    "ext_duckdb_tpch__cache_ext_sampling__iter1",
+    "ext_duckdb_tpch__cache_ext_s3fifo__iter1",
+    "ext_duckdb_tpch__baseline_lru__iter1",
+    "ext_duckdb_tpch__cache_ext_as3fifo_v3__iter1",
+    "ext_duckdb_tpch__baseline_mglru__iter1",
+    "ext_filebench_webserver__baseline_lru__iter1",
+    "ext_filebench_webserver__cache_ext_sampling__iter1",
+    "ext_filebench_webserver__cache_ext_as3fifo_v3__iter1",
+    "ext_filebench_webserver__baseline_mglru__iter1",
+    "ext_filebench_webserver__cache_ext_s3fifo__iter1",
+    "ext_cloudphysics_trace__baseline_mglru__iter1",
+    "ext_cloudphysics_trace__cache_ext_as3fifo_v3__iter1",
+    "ext_cloudphysics_trace__cache_ext_sampling__iter1",
+    "ext_cloudphysics_trace__cache_ext_s3fifo__iter1",
+    "ext_cloudphysics_trace__baseline_lru__iter1"
+  ]
+}

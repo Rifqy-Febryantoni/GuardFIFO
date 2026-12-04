@@ -1,0 +1,16 @@
+{
+  "run_name": "phase5_unseen_filebench_v2",
+  "seed": 20261205,
+  "kernel": "6.6.8-cache-ext+",
+  "frozen_v3_sha256": "57021ffc6c38fe41c6816f270269c34842eebe6174a057fde8779dbf3d385a66",
+  "script_sha256": "531cbc9ec1cf8cd1331556ae783a59b7306c03d80f9fb4969a7d200c5ce32c69",
+  "utc_start": "2026-12-04T01:49:34.791770+00:00",
+  "total_units": 5,
+  "execution_order": [
+    "ext_filebench_webserver__baseline_mglru__iter1",
+    "ext_filebench_webserver__cache_ext_as3fifo_v3__iter1",
+    "ext_filebench_webserver__cache_ext_s3fifo__iter1",
+    "ext_filebench_webserver__cache_ext_sampling__iter1",
+    "ext_filebench_webserver__baseline_lru__iter1"
+  ]
+}

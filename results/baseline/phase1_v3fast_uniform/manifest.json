@@ -1,0 +1,167 @@
+{
+  "run_name": "phase1_v3fast_uniform",
+  "suite": "ycsb_scaled",
+  "seed": 20261304,
+  "iterations": 2,
+  "cpu_mask": "0,2",
+  "no_smt_toggle": true,
+  "ycsb_branch": "leveldb-latency",
+  "fail_fast": true,
+  "wrapper_sha256": "64eb7018c1d8917eddc8a61d50e983f49d58a50e53b1d82cdaab602494702183",
+  "system_pre_run": {
+    "utc": "2026-12-02T10:11:55Z",
+    "uname_r": "6.6.8-cache-ext+",
+    "nproc": 4,
+    "uptime": "10:11:54 up  7:45,  1 user,  load average: 3.83, 5.60, 5.75",
+    "free_h": "total        used        free      shared  buff/cache   available\nMem:            31Gi       2.4Gi        28Gi       4.0Mi       1.4Gi        28Gi\nSwap:             0B          0B          0B",
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root        61G  7.0G   55G  12% /\n/dev/sdb1       147G   43G   97G  31% /mnt",
+    "git_commit": "6c3b8a0df790c3182a4f6cab33f3e4db23d6f813"
+  },
+  "total_units": 16,
+  "execution_plan": [
+    {
+      "order": 1,
+      "unit_id": "uniform_scaled50m__cache_ext_sampling__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 2,
+      "unit_id": "uniform_scaled50m__cache_ext_sampling__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_sampling",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 3,
+      "unit_id": "uniform_scaled50m__cache_ext_fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 4,
+      "unit_id": "uniform_scaled50m__cache_ext_fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 5,
+      "unit_id": "uniform_scaled50m__baseline_lru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "baseline_lru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 6,
+      "unit_id": "uniform_scaled50m__cache_ext_lhd__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 7,
+      "unit_id": "uniform_scaled50m__baseline_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "baseline_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 8,
+      "unit_id": "uniform_scaled50m__cache_ext_mru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_mru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 9,
+      "unit_id": "uniform_scaled50m__cache_ext_mglru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 10,
+      "unit_id": "uniform_scaled50m__cache_ext_s3fifo__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 11,
+      "unit_id": "uniform_scaled50m__cache_ext_mglru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_mglru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 12,
+      "unit_id": "uniform_scaled50m__cache_ext_lhd__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_lhd",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 13,
+      "unit_id": "uniform_scaled50m__cache_ext_mru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_mru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 14,
+      "unit_id": "uniform_scaled50m__cache_ext_s3fifo__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "cache_ext_s3fifo",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 15,
+      "unit_id": "uniform_scaled50m__baseline_mglru__iter2",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "baseline_mglru",
+      "iteration": 2,
+      "cgroup_size_bytes": 1073741824
+    },
+    {
+      "order": 16,
+      "unit_id": "uniform_scaled50m__baseline_lru__iter1",
+      "comparison_class": "generic",
+      "benchmark": "uniform_scaled50m",
+      "policy_id": "baseline_lru",
+      "iteration": 1,
+      "cgroup_size_bytes": 1073741824
+    }
+  ]
+}

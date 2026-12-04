@@ -1,0 +1,13 @@
+{
+  "run_name": "phase1_v2_ycsb_c",
+  "finished_utc": "2026-12-02T07:45:51Z",
+  "total_recorded": 24,
+  "ok_count": 24,
+  "failed_count": 0,
+  "dmesg_audit": {
+    "dmesg_log_path": "/home/ubuntu/cache_ext/lab_workspace/logs/phase1_v2_ycsb_c_dmesg.log",
+    "dmesg_tail_lines": 50,
+    "flagged_count": 0,
+    "flagged_samples": []
+  }
+}
