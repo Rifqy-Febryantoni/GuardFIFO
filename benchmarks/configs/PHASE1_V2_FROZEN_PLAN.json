@@ -1,0 +1,134 @@
+{
+  "plan_version": "phase1-baseline-v2",
+  "supersedes": "phase1-baseline-v1 (preserved; v1 failed on Azure Hyper-V SMT sysfs EIO)",
+  "frozen_utc": "2026-12-01T16:07:30Z",
+  "repo_commit": "6c3b8a0",
+  "kernel": "6.6.8-cache-ext+",
+  "vm_profile": {
+    "sku": "Standard_E4ds_v4",
+    "vcpus": 4,
+    "verified_topology": {
+      "core_0_siblings": "0-1",
+      "core_1_siblings": "2-3",
+      "selected_non_sibling_cpus": "0,2"
+    },
+    "smt_mode": "no-smt-toggle (workload pinned to physical non-sibling cores 0,2 via taskset; cpus 1,3 remain online for kernel/OS)",
+    "cpu_mask": "0,2",
+    "ram_gib": 31,
+    "swap": "off"
+  },
+  "suites": [
+    {
+      "run_name": "phase1_v2_filesearch",
+      "suite": "filesearch",
+      "comparison_class": "generic",
+      "dataset": "original_linux_v6.6_tree (/mnt/work/filesearch_linux)",
+      "cgroup_mib": 1024,
+      "iterations": 3,
+      "seed": 20261201,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_mru", "cache_ext_fifo", "cache_ext_sampling", "cache_ext_s3fifo"]
+    },
+    {
+      "run_name": "phase1_v2_cpu_overhead",
+      "suite": "cpu_overhead",
+      "comparison_class": "generic",
+      "dataset": "original_fio_10GiB_randread (/mnt/work/fio_dir)",
+      "cgroup_sizes_gib": [5, 10],
+      "runtime_seconds": 60,
+      "nr_threads": 8,
+      "iterations": 1,
+      "seed": 20261202,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_nop", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    },
+    {
+      "run_name": "phase1_v2_get_scan",
+      "suite": "get_scan",
+      "comparison_class": "app_informed",
+      "dataset": "scaled50m_leveldb (/mnt/work/leveldb_scaled50m, nr_entry=50000000)",
+      "cgroup_mib": 1024,
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261203,
+      "policies": ["baseline_lru", "baseline_lru_fadvise_SEQUENTIAL", "baseline_lru_fadvise_NOREUSE", "baseline_lru_fadvise_DONTNEED", "baseline_mglru", "cache_ext_get_scan"]
+    },
+    {
+      "run_name": "phase1_v2_twitter_c17",
+      "suite": "twitter",
+      "comparison_class": "generic",
+      "dataset": "original_twitter_cluster17 (/mnt/work)",
+      "clusters": ["17"],
+      "cgroup_formula": "max(10%_db + 20MiB, 70MiB)",
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261217,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    },
+    {
+      "run_name": "phase1_v2_twitter_c18",
+      "suite": "twitter",
+      "comparison_class": "generic",
+      "dataset": "original_twitter_cluster18 (/mnt/work)",
+      "clusters": ["18"],
+      "cgroup_formula": "max(10%_db + 20MiB, 70MiB)",
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261218,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    },
+    {
+      "run_name": "phase1_v2_twitter_c24",
+      "suite": "twitter",
+      "comparison_class": "generic",
+      "dataset": "original_twitter_cluster24 (/mnt/work)",
+      "clusters": ["24"],
+      "cgroup_formula": "max(10%_db + 20MiB, 70MiB)",
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261224,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    },
+    {
+      "run_name": "phase1_v2_twitter_c52",
+      "suite": "twitter",
+      "comparison_class": "generic",
+      "dataset": "original_twitter_cluster52 (/mnt/work)",
+      "clusters": ["52"],
+      "cgroup_formula": "max(10%_db + 20MiB, 70MiB)",
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261252,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    },
+    {
+      "run_name": "phase1_v2_twitter_c34",
+      "suite": "twitter",
+      "comparison_class": "generic",
+      "dataset": "original_twitter_cluster34 (/mnt/work)",
+      "clusters": ["34"],
+      "cgroup_formula": "max(10%_db + 20MiB, 70MiB)",
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261234,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    },
+    {
+      "run_name": "phase1_v2_ycsb_scaled",
+      "suite": "ycsb_scaled",
+      "comparison_class": "generic",
+      "dataset": "scaled50m_leveldb (/mnt/work/leveldb_scaled50m, nr_entry=50000000)",
+      "workloads": ["ycsb_a", "ycsb_c", "ycsb_d", "ycsb_e", "uniform"],
+      "cgroup_mib": 1024,
+      "warmup_seconds": 45,
+      "runtime_seconds": 240,
+      "iterations": 3,
+      "seed": 20261209,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+    }
+  ]
+}

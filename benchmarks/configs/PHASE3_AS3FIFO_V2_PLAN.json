@@ -1,0 +1,31 @@
+{
+  "plan_version": "phase3-as3fifo-v2-diag-all",
+  "frozen_utc": "2026-12-02T12:34:30Z",
+  "comparison_class": "generic",
+  "repo_commit": "6c3b8a0",
+  "policy_id": "cache_ext_as3fifo_v2",
+  "policy_version": "as3fifo-v2",
+  "prior_version_preserved": "results/ablation_v1",
+  "artifacts_sha256": {
+    "cache_ext_as3fifo_v2.bpf.c": "7d405310d4a0e946082f4e679f1fa4715909fb8df0d7dff5ac2b1e9aebe77e39",
+    "cache_ext_as3fifo_v2.c": "adbedd2ea8ed998ab4580d3df1be147f9e2278855f75bafc383b9c2dc12eef4e",
+    "Makefile": "051adca6c7c3489db23289b2682d655607e2550bda18220840487726ba7d19b4",
+    "cache_ext_as3fifo_v2.out": "8ee6e16872235c96c68a553e8489010050ea78ab171043b3f2c39839203dcb5d",
+    "run_suite.py": "d1ba7d942ee5389a87f557e2bb267b95fa0014d44cac34940ed44c65c059040b",
+    "analyze.py": "94254b7d5ba51caf77c7fdcd3683bbd0019a9a6cda79976d480ac6e823313587"
+  },
+  "delta_from_v1": [
+    "Tighter Looping-Scan Guard trigger: GUARD_GHOST_MIN_PCT=55 (was 35) and GUARD_REUSE_MAX_PCT=3 including win_small_promoted (was 10 without promotions)",
+    "Drift-free small_pct adaptation: bounded [5..15] init=7 (was [5..25] init=10), denominator switched from ev_s to total admissions (ad) with ev_s >= ev/4 guard"
+  ],
+  "diagnostic_suites": [
+    {"run_name": "phase3_v2_filesearch", "suite": "filesearch", "seed": 20263201, "iterations": 1, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_mru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]},
+    {"run_name": "phase3_v2_ycsb_d", "suite": "ycsb_scaled", "workloads": "ycsb_d", "seed": 20263202, "iterations": 1, "warmup": 30, "runtime": 60, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]},
+    {"run_name": "phase3_v2_uniform", "suite": "ycsb_scaled", "workloads": "uniform", "seed": 20263203, "iterations": 1, "warmup": 30, "runtime": 60, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]},
+    {"run_name": "phase3_v2_ycsb_a", "suite": "ycsb_scaled", "workloads": "ycsb_a", "seed": 20263204, "iterations": 1, "warmup": 30, "runtime": 60, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]},
+    {"run_name": "phase3_v2_ycsb_c", "suite": "ycsb_scaled", "workloads": "ycsb_c", "seed": 20263205, "iterations": 1, "warmup": 30, "runtime": 60, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]},
+    {"run_name": "phase3_v2_ycsb_e", "suite": "ycsb_scaled", "workloads": "ycsb_e", "seed": 20263206, "iterations": 1, "warmup": 30, "runtime": 60, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]},
+    {"run_name": "phase3_v2_twitter_c34", "suite": "twitter", "clusters": "34", "seed": 20263207, "iterations": 1, "warmup": 30, "runtime": 60, "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo_v2"]}
+  ],
+  "output_root": "results/ablation_v2"
+}

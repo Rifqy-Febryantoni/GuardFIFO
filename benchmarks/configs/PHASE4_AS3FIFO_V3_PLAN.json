@@ -1,0 +1,47 @@
+{
+  "plan_version": "phase4-as3fifo-v3-full-fair",
+  "frozen_utc": "2026-12-02T14:13:30Z",
+  "comparison_class": "generic",
+  "repo_commit": "6c3b8a0",
+  "policy_id": "cache_ext_as3fifo_v3",
+  "policy_version": "as3fifo-v3",
+  "prior_versions_preserved": [
+    "results/baseline",
+    "results/ablation_v1",
+    "results/ablation_v2"
+  ],
+  "artifacts_sha256": {
+    "cache_ext_as3fifo_v3.bpf.c": "8d65ec614f86cff556163ca802ab445b843151d98954ae8970de8c868edf0b26",
+    "cache_ext_as3fifo_v3.c": "9f30d800beacf44f7cd01c792067fd83a342a8542445f71070b26e37c27132fb",
+    "Makefile": "74f0193b874afa84615294773c5756aabbda679f73e63d27c4c383946a2dc3d5",
+    "cache_ext_as3fifo_v3.out": "57021ffc6c38fe41c6816f270269c34842eebe6174a057fde8779dbf3d385a66",
+    "run_suite.py": "ec4fe84b71422e0558e64e790a481651483654706a0eabdd3280f80e36946b39",
+    "run_phase_shift_test.py": "086c2a86c4d8b9a797f26333a831225efa05a9df807ad1212782c368ae58922d",
+    "run_phase4_v3_full.sh": "3142f9cd09136fab5001260bcc5aa0dce8e5cdd7cb14b3ced875e808ab88af98",
+    "analyze.py": "94254b7d5ba51caf77c7fdcd3683bbd0019a9a6cda79976d480ac6e823313587"
+  },
+  "delta_from_v2": [
+    "Tighter small_pct bounds [5%..10%] init=7% step=1% (was [5%..15%])",
+    "Recalibrated ghost-hit adaptation thresholds GHOST_HIGH_AD_PCT=40 / GHOST_LOW_AD_PCT=20 (was 25/10) so main_list keeps 90%..95% cache space on DB workloads",
+    "Added min/max small_pct exit telemetry (zero runtime overhead)"
+  ],
+  "watchdog_protection": {
+    "per_unit_timeout_sec": 600,
+    "fail_fast_stop_on_error": true,
+    "lock_file": ".bench_lock"
+  },
+  "suites_total_runs": 129,
+  "suites": [
+    {"run_name": "phase4_v3_cpu_overhead", "suite": "cpu_overhead", "seed": 20264301, "n": 2, "runs": 20},
+    {"run_name": "phase4_v3_filesearch", "suite": "filesearch", "seed": 20264302, "n": 3, "runs": 15},
+    {"run_name": "phase4_v3_twitter_c34", "suite": "twitter", "clusters": "34", "seed": 20264303, "n": 3, "warmup": 30, "runtime": 90, "runs": 12},
+    {"run_name": "phase4_v3_twitter_c17", "suite": "twitter", "clusters": "17", "seed": 20264304, "n": 3, "warmup": 30, "runtime": 90, "runs": 12},
+    {"run_name": "phase4_v3_ycsb_d", "suite": "ycsb_scaled", "workloads": "ycsb_d", "seed": 20264305, "n": 3, "warmup": 30, "runtime": 60, "runs": 12},
+    {"run_name": "phase4_v3_uniform", "suite": "ycsb_scaled", "workloads": "uniform", "seed": 20264306, "n": 3, "warmup": 30, "runtime": 60, "runs": 12},
+    {"run_name": "phase4_v3_ycsb_a", "suite": "ycsb_scaled", "workloads": "ycsb_a", "seed": 20264307, "n": 3, "warmup": 30, "runtime": 60, "runs": 12},
+    {"run_name": "phase4_v3_ycsb_c", "suite": "ycsb_scaled", "workloads": "ycsb_c", "seed": 20264308, "n": 3, "warmup": 30, "runtime": 60, "runs": 12},
+    {"run_name": "phase4_v3_ycsb_e", "suite": "ycsb_scaled", "workloads": "ycsb_e", "seed": 20264309, "n": 3, "warmup": 30, "runtime": 60, "runs": 12},
+    {"run_name": "phase4_v3_phase_shift", "suite": "phase_shift", "seed": 20264310, "n": 2, "runs": 10}
+  ],
+  "output_root": "results/guardfifo_main"
+}

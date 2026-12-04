@@ -1,0 +1,84 @@
+{
+  "plan_version": "phase3-as3fifo-v1-pilot",
+  "frozen_utc": "2026-12-02T11:29:00Z",
+  "comparison_class": "generic",
+  "repo_commit": "6c3b8a0",
+  "policy_id": "cache_ext_as3fifo",
+  "policy_version": "as3fifo-v1",
+  "artifacts_sha256": {
+    "cache_ext_as3fifo.bpf.c": "1f97f265e98928be3e360ee1b7e14c7a8c392a96a03898e1584d61127c545ea8",
+    "cache_ext_as3fifo.c": "679d658d1853c0da8221d126bba803692310efd857fa3feef50fc48a12f2d9fc",
+    "Makefile": "030a45842784610de3b5dc9df54e5d9d169b0a4d8ef578f42c987933311bccd2",
+    "cache_ext_as3fifo.out": "360c8b92e9e8688a501f39fd19017a05dbf29533e4a74c8a56720033555e1401",
+    "run_suite.py": "88ab0b57ee908c9e00d92e6b02c667973341f051e60fca87c9361ef42c933377",
+    "analyze.py": "94254b7d5ba51caf77c7fdcd3683bbd0019a9a6cda79976d480ac6e823313587"
+  },
+  "frozen_policy_parameters": {
+    "MAX_FREQ": 3,
+    "SMALL_PCT_INIT": 10,
+    "SMALL_PCT_MIN": 5,
+    "SMALL_PCT_MAX": 25,
+    "SMALL_PCT_STEP": 2,
+    "GHOST_HIGH_PCT": 20,
+    "GHOST_LOW_PCT": 5,
+    "GUARD_MAIN_MIN": "7/10",
+    "GUARD_GHOST_MIN_PCT": 35,
+    "GUARD_REUSE_MAX_PCT": 10,
+    "GUARD_EXIT_SMALL_REUSE_PCT": 15,
+    "GUARD_IDLE_WINDOWS_EXIT": 3,
+    "GUARD_MIN_SMALL_PAGES": 64,
+    "WINDOW_SIZE": "max(2048, cache_size / 2)",
+    "GHOST_MAP_TYPE": "BPF_MAP_TYPE_LRU_HASH (common LRU, max_entries=cache_size)",
+    "EVICTION_API": "100% bpf_cache_ext_list_iterate_extended (zero sampling)"
+  },
+  "fairness_audit": {
+    "hooks": ["init", "folio_added", "folio_accessed", "folio_evicted", "evict_folios"],
+    "dir_watcher": "recursive=true + fexit/vfs_open",
+    "loader_args": "--watch_dir --cgroup_size --cgroup_path (identical to cache_ext_s3fifo)",
+    "app_signals": "NONE (no PID map, no fadvise, no LevelDB last_page heuristic)"
+  },
+  "pilot_suites": [
+    {
+      "run_name": "phase3_v1_filesearch",
+      "suite": "filesearch",
+      "seed": 20263101,
+      "iterations": 2,
+      "cgroup_mib": 1024,
+      "cpu_mask": "0,2",
+      "no_smt_toggle": true,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_mru", "cache_ext_s3fifo", "cache_ext_as3fifo"],
+      "hypothesis": "H1: Looping-Scan Guard activates on looping scan and reverses s3fifo thrashing"
+    },
+    {
+      "run_name": "phase3_v1_ycsb_d",
+      "suite": "ycsb_scaled",
+      "workloads": "ycsb_d",
+      "ycsb_branch": "leveldb-latency",
+      "seed": 20263102,
+      "iterations": 2,
+      "warmup_seconds": 30,
+      "runtime_seconds": 60,
+      "cgroup_mib": 1024,
+      "cpu_mask": "0,2",
+      "no_smt_toggle": true,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo"],
+      "hypothesis": "H2: Single-lookup + read-before-write zero-atomic hit path reduces folio_accessed tax vs s3fifo with 0 guard false-triggers"
+    },
+    {
+      "run_name": "phase3_v1_uniform",
+      "suite": "ycsb_scaled",
+      "workloads": "uniform",
+      "ycsb_branch": "leveldb-latency",
+      "seed": 20263103,
+      "iterations": 2,
+      "warmup_seconds": 30,
+      "runtime_seconds": 60,
+      "cgroup_mib": 1024,
+      "cpu_mask": "0,2",
+      "no_smt_toggle": true,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_s3fifo", "cache_ext_as3fifo"],
+      "hypothesis": "H3: Zero guard false-trigger on uniform random reads; retains or exceeds s3fifo advantage"
+    }
+  ],
+  "output_root": "results/ablation_v1"
+}

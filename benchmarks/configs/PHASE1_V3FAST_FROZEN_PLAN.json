@@ -1,0 +1,26 @@
+{
+  "plan_version": "phase1-diag-fast-v3",
+  "approved_by_user_utc": "2026-12-02T08:14:04Z",
+  "purpose": "Fast diagnostic completion of remaining YCSB access patterns (Latest, 50/50 R/W, Range Scan, Uniform) to cover all workload regimes before Fase 2 while preserving Azure credits; strictly separated from 240s/iter=3 v2 suites.",
+  "repo_commit": "6c3b8a0",
+  "kernel": "6.6.8-cache-ext+",
+  "wrapper_sha256": "64eb7018c1d8917eddc8a61d50e983f49d58a50e53b1d82cdaab602494702183",
+  "profile": {
+    "ycsb_branch": "leveldb-latency",
+    "dataset": "/mnt/work/leveldb_scaled50m (50M entries, 11 GiB)",
+    "cgroup_mib": 1024,
+    "warmup_seconds": 30,
+    "runtime_seconds": 60,
+    "iterations": 2,
+    "cpu_mask": "0,2",
+    "no_smt_toggle": true,
+    "fail_fast": true,
+    "policies": ["baseline_lru", "baseline_mglru", "cache_ext_fifo", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_lhd", "cache_ext_mglru"]
+  },
+  "suites": [
+    {"run_name": "phase1_v3fast_ycsb_d", "workload": "ycsb_d", "seed": 20261301},
+    {"run_name": "phase1_v3fast_ycsb_a", "workload": "ycsb_a", "seed": 20261302},
+    {"run_name": "phase1_v3fast_ycsb_e", "workload": "ycsb_e", "seed": 20261303},
+    {"run_name": "phase1_v3fast_uniform", "workload": "uniform", "seed": 20261304}
+  ]
+}

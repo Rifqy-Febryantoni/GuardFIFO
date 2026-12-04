@@ -1,0 +1,39 @@
+{
+  "plan_version": "phase4b-as3fifo-v3-head2head-all-ebpf",
+  "frozen_utc": "2026-12-03T03:34:30Z",
+  "comparison_class": "generic",
+  "repo_commit": "6c3b8a0",
+  "policy_id": "cache_ext_as3fifo_v3",
+  "policy_binary_unchanged_sha256": "57021ffc6c38fe41c6816f270269c34842eebe6174a057fde8779dbf3d385a66",
+  "purpose": "Direct same-session head-to-head comparison of frozen as3fifo-v3 against strongest non-s3fifo eBPF peers (cache_ext_sampling/LFU, cache_ext_lhd, cache_ext_mru) + baselines on the 3 workloads where those peers are most competitive",
+  "output_root": "results/guardfifo_head2head",
+  "suites": [
+    {
+      "run_name": "phase4b_h2h_filesearch",
+      "suite": "filesearch",
+      "seed": 20264401,
+      "iterations": 2,
+      "policies": ["baseline_lru", "cache_ext_mru", "cache_ext_sampling", "cache_ext_s3fifo", "cache_ext_as3fifo_v3"]
+    },
+    {
+      "run_name": "phase4b_h2h_twitter_c17",
+      "suite": "twitter",
+      "clusters": "17",
+      "seed": 20264402,
+      "iterations": 2,
+      "warmup_seconds": 30,
+      "runtime_seconds": 60,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_sampling", "cache_ext_lhd", "cache_ext_s3fifo", "cache_ext_as3fifo_v3"]
+    },
+    {
+      "run_name": "phase4b_h2h_twitter_c34",
+      "suite": "twitter",
+      "clusters": "34",
+      "seed": 20264403,
+      "iterations": 2,
+      "warmup_seconds": 30,
+      "runtime_seconds": 60,
+      "policies": ["baseline_lru", "baseline_mglru", "cache_ext_sampling", "cache_ext_lhd", "cache_ext_s3fifo", "cache_ext_as3fifo_v3"]
+    }
+  ]
+}
