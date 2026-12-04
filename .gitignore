@@ -1,0 +1,25 @@
+# Build artifacts
+*.o
+*.out
+*.skel.h
+vmlinux.h
+benchmarks/external/trace_replayer
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Datasets & runtime locks
+benchmarks/external/traces/
+.bench_lock
+*.tar.gz
+*.zst
+*.u32
+
+# OS / editors
+.DS_Store
+*.swp
+*~
