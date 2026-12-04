@@ -1,6 +1,6 @@
 # GuardFIFO: Adaptive Multi-FIFO Page Cache Eviction Policy for Linux eBPF
 
-**GuardFIFO** is an adaptive Linux page cache eviction policy built on top of the [`cache_ext`](https://github.com/cache-ext/cache_ext) eBPF framework (SOSP 2025). It operates purely on generic kernel signals (no application hints required) and adapts automatically across diverse cache access patterns — including one-hit scans, looping sequential scans exceeding RAM, skewed/hot database workloads, and dynamic phase shifts.
+**GuardFIFO** is an adaptive Linux page cache eviction policy built on top of the [`cache_ext`](https://github.com/cache-ext/cache_ext) eBPF framework (SOSP 2025). It operates purely on generic kernel signals (no application hints required) and adapts automatically across diverse cache access patterns including one-hit scans, looping sequential scans exceeding RAM, skewed/hot database workloads, and dynamic phase shifts.
 
 ![GuardFIFO Architecture](docs/figures/guardfifo_architecture.png)
 
